@@ -200,7 +200,7 @@ Finally, `ORDER BY revenue DESC, e.id ASC` sorts events by highest revenue first
 
 **Video Submission Link:**
 
-[PASTE_YOUR_GOOGLE_DRIVE_OR_YOUTUBE_LINK_HERE]
+[https://drive.google.com/file/d/1zKw51LhywS8swTLszdmvB7epUdbbfPXj/view?usp=sharing]
 
 Make sure the video link is publicly accessible or available to anyone with the link.
 
